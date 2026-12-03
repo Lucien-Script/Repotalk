@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>RepoTalk Settings</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      background-color: #2da44e;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2c974b;
+    }
+    .secondary-button {
+      width: auto;
+      padding: 8px 12px;
+      background-color: #f7f7f7;
+      color: #333;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .secondary-button:hover {
+      background-color: #e5e5e5;
+    }
+    .support-section {
+      margin-top: 20px;
+    }
+    .support-text {
+      font-size: 14px;
+      color: #666;
+    }
+    .support-button {
+      width: 100%;
+      padding: 8px;
+      background-color: #f6f8fa;
+      color: #24292f;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .support-button:hover {
+      background-color: #f3f4f6;
+    }
+    .heart {
+      font-size: 16px;
+      margin-left: 5px;
+      color: #cf222e;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 8px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    select[size] {
+      width: 100%;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-group">
+    <label for="apiKey">OpenRouter API Key:</label>
+    <input type="password" id="apiKey" placeholder="Enter your API key">
+    <button id="getApiKey" class="secondary-button">Get API Key &#x1F511;</button>
+  </div>
+  <div class="form-group">
+    <label for="model">Select Model (Default: Nemotron 3.5 Super VL, free):</label>
+    <input type="text" id="modelSearch" placeholder="Click to search models..." class="search-input">
+    <select id="model" size="6" style="display: none;">
+      <option value="">Loading models...</option>
+    </select>
+    <div id="modelError" class="error-text" style="display: none; color: #cf222e; font-size: 12px; margin-top: 4px;"></div>
+  </div>
+  <button id="save">Save Settings</button>
+  
+  <div class="support-section">
+    <p class="support-text">RepoTalk is completely free, donate to support our work</p>
+    <button id="support" class="support-button">
+      Support RepoTalk <span class="heart">&#x2764;</span>
+    </button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
